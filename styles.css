@@ -1,0 +1,30 @@
+body {
+font-family: Arial, sans-serif;
+text-align: center;
+}
+
+#container {
+margin: 20px auto;
+}
+
+.bar {
+fill: #36A2EB;
+}
+
+.bar:hover {
+fill: #FF6384;
+}
+
+#tooltip {
+position: absolute;
+background: #333;
+color: rgb(253, 242, 242);
+padding: 10px;
+border-radius: 5px;
+pointer-events: none;
+opacity: 0.9;
+}
+.tooltip.hidden {
+display: none;
+}
+
